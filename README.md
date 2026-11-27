@@ -125,7 +125,7 @@ Trying to participate in hackathons to maybe get a chance to travel the world fo
 
 
 <div align="center">
-<img src="https://komarev.com/ghpvc/?username=be-keb&color=238636&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=be-keb&color=238636&style=for-the-badge&label=PROFILE+VIEWS&base=5000" alt="Profile views" />
 
 
 <a href="https://discord.com/users/be_akverse">
