@@ -30,7 +30,7 @@
   <circle cx="36" cy="35" r="6" fill="#5e4a72"/>
   <circle cx="56" cy="35" r="6" fill="#8e7498"/>
   <circle cx="76" cy="35" r="6" fill="#cfc0da"/>
-  <text x="350" y="40" font-family="'Courier New', monospace" font-size="15" fill="#d8cde2" text-anchor="middle">$ ~ # @yahya</text>
+  <text x="350" y="40" font-family="'Courier New', monospace" font-size="15" fill="#d8cde2" text-anchor="middle">@~yahya</text>
 
   <g font-family="'Courier New', monospace" fill="#d8cde2">
     <text x="60" y="92" font-size="12">*<animate attributeName="opacity" values="0.2;1;0.2" dur="2.6s" begin="0.2s" repeatCount="indefinite"/></text>
@@ -157,7 +157,7 @@
 
   <line x1="24" y1="376" x2="676" y2="376" stroke="#3a2d52" stroke-width="1" stroke-dasharray="4,6"/>
   <text x="34" y="406" font-family="'Courier New', monospace" font-size="14" fill="#d8cde2">hi! i'm yahya. i make things for the web.</text>
-  <rect x="482" y="392" width="9" height="17" fill="#cfc0da">
+  <rect x="380" y="392" width="9" height="17" fill="#cfc0da">
     <animate attributeName="opacity" values="1;0" keyTimes="0;0.5" calcMode="discrete" dur="1s" repeatCount="indefinite"/>
   </rect>
 </svg>
