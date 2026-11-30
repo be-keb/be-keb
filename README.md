@@ -3,7 +3,6 @@
   <img src="https://www.gitskins.com/api/section/pixel-room?username=be-keb&mode=dark&v=2026-11-11" width="100%" alt="BekeB's pixel studio" />
 </picture></a>
 
-<sub>The window shows the weather in ISB, Pakistan right now. The monitor scrolls my latest commits; the shelf holds a book for each language I write.</sub>
 
 <a href="https://github.com/be-keb">GitHub</a> · <a href="https://beakportfolio.netlify.app">Website</a>
 
