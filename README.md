@@ -1,6 +1,6 @@
 <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=be-keb"><picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-room?username=be-keb&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/pixel-room?username=be-keb&mode=dark&v=2026-11-11" width="100%" alt="BekeB's pixel studio" />
+  <img src="https://www.gitskins.com/api/section/pixel-room?username=be-keb&mode=dark&v=2026-31-12" width="100%" alt="BekeB's pixel studio" />
 </picture></a>
 
 
